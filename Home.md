@@ -1,1 +1,1 @@
-Welcome to the OpenMoor wiki!
+Welcome to the OpenMOOR wiki!
